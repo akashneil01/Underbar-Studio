@@ -1,0 +1,149 @@
+﻿UNDERBAR STUDIO 8.0.0    /    Windows 11 x64
+Lian Li 8.8-inch Universal Screen    /    1920 x 480
+
+RELEASE NOTES
+
+This unsigned build is supplied for review. Opening the archive does not install anything. The installer asks before changing an existing installation. A later upgrade uses %LOCALAPPDATA%\Programs\\Underbar Studio, preserves the sign-in preference and retains the existing FPS service. It leaves L-Connect alone. The first launch of Studio 8 imports studio7.json if no Studio 8 configuration exists. The app uses a shared single-instance lock. Opening Studio 8 again brings its own window forward. Right-click the tray icon for Open file location.
+
+7.1    Reliability
+System > Health shows USB, ring, FPS helper, AI data age, media, notifications, app CPU and memory. A stalled game feed can reopen the FPS connection after 15 seconds, at most once per two minutes. Starting a stopped helper depends on Windows access. A fatal error can trigger one tray restart. System > Maintenance includes local installer selection, startup, backup, restore and previous settings. studio8.json has a previous copy and a periodic recovery copy. Version history offers local snapshots of eligible installations, created on update. A rollback restores application files separately from settings and services. Keep trusted backups. No remote updater runs.
+
+7.2    Studio and designer
+Use Ctrl+K inside Studio to find a page. Six main sections group 28 pages. Advanced controls reveals additional pages in the sidebar. Right-click a dashboard or the preview for favourites and 15, 30 or 60 minute holds. A hold returns to your previous selection. Ctrl+Alt with Left, Right, A, U, D, F, P or M selects previous, next, Auto, visibility, dismiss, favourite, hold or play/pause when global shortcuts are on. Rebind in Maintenance. The designer supports Ctrl+Z, Ctrl+Y, snapping to nearby edges and centres and Alt-drag for free placement.
+
+7.3    Visual families
+Dashboards > Design previews Obsidian Pro, Motorsport, Founders, Studio Reference, Aurora and Monochrome. Main views use these designs and specialist dashboards have dedicated layouts. The classic selection retains earlier styles. Ambient offers a flow clock, landscape, flip clock and waves. Collection adds Pit lane, AI shift, Match day and After hours. Select a starter to add a separate editable copy. The 72 widget selections include scores, tasks, GPU cost, jitter and efficiency. The .underbar format shares canvas labels, placement, colours, base design and six lighting zones locally. Exports exclude wallpaper and account paths. Review text before sharing. There is no hosted marketplace.
+
+7.4    Context and notifications
+The companion panel can combine game stats, media, AI, weather or agenda on the main views. A small status line can keep an active AI task visible during a game. Floating alerts cover part of the display temporarily. Calls and important prompts can expand. App rules, profile restrictions, meetings, Do not disturb and privacy can suppress details. Lighting > Atmosphere has per-game colours and nine choices including the existing effect. Profile overrides are separate. Selecting Screen edges samples two narrow primary-monitor strips locally. Fresh defaults do not select it. Listening keeps Spotify Groove by default. Three bands needs audio analysis or active Groove.
+
+7.5    Sessions and listening
+Home > Insights compares saved sessions, updates CSV export and provides a GPU-only rupee tariff. Performance compares the median of up to ten earlier sessions at the same target, requiring two sessions with at least 30 FPS samples each. A 15 percent drop can flag a change. Pacing estimates variation between one-second samples. CPU and GPU load hints are estimates. Reported 1% and 0.1% lows are worst observed windows. FPS per watt uses paired readings. Daily digest counts local gaming, AI use, completed task alerts, focus time and sampled GPU energy. Its cost excludes the rest of the PC. Listening room shows peak, RMS, stereo balance and shared output format. Peripherals requires battery reporting by the device. Line quality uses up to 60 probes to your configured host. Loss includes unanswered probes, jitter is the mean change between adjacent valid round trips.
+
+8.0    Desk profiles and integrations
+Intelligence > Desk profiles combines screen, design, ring effect, alert policy and brightness. Choose Automatic, Competitive, Cinematic, Deep work, AI studio, Listening, Late night or Movie. Switch back to Automatic after editing a profile. Time ranges use local hours. A dashboard pin has priority over profile routing. Independent game and audio layouts stay available.
+
+Integrations > Live feed offers the following optional inputs.
+
+* Task board shows up to three recent statuses and OpenAI usage windows when available. Claude and Gemini recognition is opt-in. Enable AI detection and Browser titles for supported browser windows and App status controls for accessible English status events. Names and controls can change. No Claude or Gemini quota integration is included. Usage percentages refer to available OpenAI readings only. No daily quota is inferred from a five-hour reading.
+* Cricket from alerts needs Windows notification access and a recognised sports notification such as a Cricbuzz alert containing KKR 162/3 (16.2 ov). It keeps only parsed score data for five minutes. No sports subscription or continuous results service is included.
+* Track photo export counts newly created image paths in a selected folder after monitoring starts. Enter the expected total and use a dedicated destination. Counts can include unrelated new files. Overwrites or pre-existing files may be missed. The monitor stops on privacy reset, lock or exit. Use Stop photo tracking before another batch.
+* Link local JSON accepts an optional UTF-8 .json file smaller than 64 KB. An external tool can replace it every 5-60 seconds. The reader checks every five seconds and rejects files older than two minutes. Fields are optional. A linked score overrides alerts. The export counter overrides linked photo progress. Example
+
+{"match":"KKR   16.2 overs","score":"162 / 3","detail":"Sample data","photo":"Image export","progress":62,"tasks":["Design   /   Review","Report   /   Working"],"throttled":false}
+
+Use synthetic data to preview. Never put credentials in this file. Throttling requires a report from the external source.
+
+NOTIFICATIONS
+
+Choose Notifications > Connect Windows and approve access. Windows access covers all apps. Underbar filters new notifications locally, polling about once per second. It ignores earlier messages. Disconnect Windows stops the listener. Some apps use their own windows, or send toasts without a caller or sender. A call must reach Windows with recognizable wording for the full-screen alert. The banner ends on notification removal, timeout or Clear alerts. Answer calls in the original app. Webmail requires browser notifications and an identifiable source. Short-lived or localized alerts may be missed.
+
+Choose Test alert to simulate an event on the current dashboard. Message previews and Recent activity start off. Recent holds up to 50 app names, times and event types in memory, with no message text. Lock, privacy mode and Do not disturb clear the session. No notification content is written to disk. Priority sender filters you enter are saved locally and included in full settings backups. Underbar's Do not disturb is independent from Windows banner settings.
+
+Rules > choose app, context, display style, animation, zone, duration, brightness and colour > Save rule. The most specific context overrides Always. Use Saved to review rules. Reset rule removes the selected app/context combination. Named apps appear after new notifications arrive. Priority senders match a portion of the notification title. A game normally gets ring-only cues except calls and critical warnings. Video suppresses routine events. Teams activity hides preview text. Clear alerts clears the local queue and marked lights without dismissing Windows notifications.
+
+Zones controls the 30 upper and 30 lower LEDs in six groups. Keep missed alerts retains local markers until dismissed. Lights off and Leave unchanged take precedence. By default the lower corners show temperatures and the middle shows your current effect or progress. The upper three groups indicate messages, AI tasks, and mail or meetings. Volume changes briefly fill the ring. Night lighting limits brightness from 10 pm to 7 am.
+
+Sources can show app-reported mic and camera activity, device battery warnings, connectivity changes and progress. Mic and camera indicators use Windows activity records and can lag or omit devices. They never record audio or video. Bluetooth alerts use the lowest reported connected battery at or below 20 percent. Wireless XInput devices can also report Low or Empty. Steam percent uses byte counts from local library manifests as Steam saves them. Completion requires a previously observed download and a completed manifest. An ICS export enables the ten-minute meeting countdown. For Resolve use Notifications > Sources > Resolve script and follow the instructions below. Installation of the script is optional. Canceled jobs do not signal success.
+
+FIRST RUN
+
+Run UnderbarSetup.exe for a per-user installation with Desktop and Start menu shortcuts. You only need one copy running. The optional installer goes to %LOCALAPPDATA%\Programs\Underbar Studio. Remove it using Windows Settings > Apps > Installed apps. The setup is unsigned. It installs no driver or service.
+
+If Studio 3 or 5 is in the tray, right-click its waveform and choose Disconnect and exit. Wait for L-Connect to resume, then exit the L-Connect tray app. The LCD uses USB LCD mode and the existing WinUSB driver. Keep the screen out of extended monitor mode. Only one app can control the LCD at a time.
+
+Select Go standalone for a one-time switch if L-Connect controls the display alone. Do not do this if L-Connect controls cooling. Exit its tray app first. Windows asks for administrator approval to save the two service settings and any matching startup entries, then stop and disable them. Studio connects directly using Windows WinUSB after the switch. Its normal startup needs no vendor service. Startup > Restore L-Connect reverses the change and disables automatic USB in Studio. Restore before removing Studio if you want L-Connect active again.
+
+If USB is free select Connect USB, then Gaming > Enable FPS access. That FPS-only request leaves services alone. Disconnect returns control. Hide to tray keeps Underbar working. Right-click its waveform for Open file location. Diagnostics shows USB, LED and sensor state. A standalone connection automatically retries after a delay of 2 to 15 seconds when Retry until ready is on. Automatic USB never stops a vendor service. If L-Connect is active, the button changes to Go standalone.
+
+STANDALONE STARTUP
+
+The installer offers Start with Windows. The same button in Startup enables sign-in in the tray, automatic USB, retries and automatic dashboard switching. The sign-in shortcut points to this copy, so install first or keep the portable folder in place. The USB device can appear late. Restart display releases the connection and waits again. Disconnect and exit stops this copy. Stop auto-start removes the sign-in shortcut. Disable previous Studio startup entries to avoid a competing copy. A manually pinned dashboard remains pinned until Auto is selected.
+
+Startup > Install boot clock is a separate administrator-approved option. It installs UnderbarClock6 in Program Files under Local Service. It starts during Windows boot and shows a landscape clock with low brightness lighting only when the LCD is free and no user has signed in. It yields at sign-in. It has no access to your media or AI settings. The first screen during firmware startup is controlled by hardware. Startup > Remove boot clock removes this optional service. Leaving Studio running while locking or sleeping requests a black frame and releases USB. Wake and unlock re-arm a previously active session. Windows and USB power management determine whether the final frame reaches the panel.
+
+Before removing L-Connect, verify it does not manage cooling. Test an entire cold boot with L-Connect, both of its services and earlier Studio versions kept from starting, then verify sleep, wake, USB replug, LED and FPS. Keep the vendor installer for firmware and mode changes. Studio leaves L-Connect installed. Only the approved ownership switch changes the vendor startup settings. Gaming > Enable FPS access remains separate and can require Windows approval.
+
+AI DESK AND WORK DESK
+
+AI & work follows the ChatGPT or Codex desktop app. The optional additional assistants use Task board. Browser titles is optional for supported browsers and Windows Terminal. Matching uses the visible title, so a renamed chat may not identify the app. Visit time pauses after two idle minutes. Work app tracking can be enabled separately. Edit work apps accepts comma-separated executable names. Timers and games keep their configured priority. Privacy mode clears AI counters and alerts and suspends these checks. Counters reset at midnight, on exit and when detection changes.
+
+Usage readings looks every five seconds for recent event metadata in CODEX_HOME or the current user's .codex sessions. It reads bounded tails of the six most recently updated rollout files from the last eight days. It keeps no prompts, responses, account credentials or raw event files. It does not call a paid API. Only reported Codex percentages are shown, with the time last observed. A missing or expired window shows a dash. Thread tokens are cumulative for the latest token reading. Context is estimated from the last token count and the model window. Task events can come from another recent thread. Remote and cloud-only sessions may have no matching record.
+
+AI alerts > App status controls opts into an English Windows accessibility check every two seconds on a recognized ChatGPT or Codex window. Enable Browser titles for web use. Studio checks supported status labels and buttons locally. It never clicks, approves or submits a request. An explicit completion or a transition from generating to new result controls with a ready composer can trigger a green banner. A recognized approval, question or limit gets an amber prompt for one minute. Errors use red for at least 20 seconds. Test buttons preview each alert. Use Dismiss in AI alerts or the tray menu. LED alerts yield after three seconds. Unsupported labels, another tab, changing titles, very short jobs and inaccessible windows can cause missed or incorrect signals. The source app is authoritative.
+
+Select AI & work > Refresh readings to check the shared ChatGPT allowance through your installed Windows Codex client's account/rateLimits/read command. Live limits checks at startup, on resume and every three minutes while the AI or work dashboard, AI settings or a supported AI app is active. Failed checks retry after 45 seconds during use. Near a reset the next check is brought forward. The client handles sign-in. Studio never receives your credentials or sends prompts. Turn Live limits off for manual refreshes. A recent local reading is marked Codex / Recent. These readings expire after ten minutes or when their reset time passes. Studio displays percent remaining, the actual short window (usually five hours on Plus) and the weekly window. A dash means that reading is unavailable. Reset times use the Windows time zone.
+
+With Usage readings on, open ChatGPT Settings > Usage for a second source. Studio can read explicit English labels for remaining or used percentages via Windows accessibility independently of task alerts. These readings expire after three minutes. Browser titles must be on for supported browsers. Privacy mode clears usage and stops checks.
+
+SPOTIFY GROOVE
+
+Sound > Spotify groove is enabled by default for detected Spotify desktop playback. Choose Ripple for moving bass waves, Pulse for full-ring kick response, or Bass meter for mirrored bass bars. Try Balanced first. Soft reduces triggers and High increases sensitivity. The normal effect returns when playback stops or pauses. Lights off, Leave unchanged and zero brightness are respected. Use Lighting > Match dashboard and set a non-zero brightness to enable the ring. The earlier Album colours and Audio spectrum effects remain under Lighting.
+
+The Windows media session identifies Spotify. During playback Groove activates output analysis even if the separate continuous Output analysis switch is off. This uses the default shared Windows output mix, including other audible apps. It never opens the microphone or writes audio. Exclusive routing and some protected streams may provide no audio. A browser music session identified only as Web player will not activate the Spotify-specific effect. The strip preview follows real samples; no synthetic beat runs in the app.
+
+QUICK TOUR
+
+Dashboards > Next cycles through 4 pages. Select any card to pin it. Auto follows activity. Set a default under Switching. Gaming > Auto gaming restores game-first priority. Automation includes per-game rules, history, break reminders, download detection, Teams and creative apps. Timers includes countdowns, a 5-minute break and a stopwatch. Stopwatch toggles start and pause, Clear watch resets. Use the taskbar icon for music and timer controls.
+
+Themes applies a style across the suite. Display selects the Aurora base palette and can flip the image or dim it at night. Lighting adjusts animation, LED intensity and speed separately. Screen intensity is image dimming. Night mode caps screen intensity at 35% and LEDs at 20% from 22:00 until 07:00. Low power reduces rendering to the sensor tick. Sensor values update about once a second. Animated pages target 8 updates per second subject to USB throughput. A gradual colour change is normal. Summit uses local time, moving sky details and the weather reading when enabled.
+
+Designer > Open editor previews the real 1920 × 480 canvas. Select a block and drag it. Resize from its lower-right corner or type dimensions. Add, duplicate, remove, re-order, change readings, font, colour, opacity, size and text. Select Text for a fixed caption. Trace graphs fill over time. Images and animated GIFs use a centre crop. Use files up to 32 MB and 36 megapixels. GIF playback samples at 10 frames per second before display rate limiting. Save pins the layout. Cancel restores the original. Up to 32 canvases, each with 48 blocks. Legacy JSON theme exports can include local wallpaper paths. Collection packs exclude them. Copy images separately between PCs.
+
+Settings backs up or restores the JSON configuration. Restoring turns off remote control, networking, hotkeys, taskbar monitoring, screen sampling, auto-USB and audio analysis. Only import files you trust. Settings and session history are separate in %LOCALAPPDATA%\Underbar\studio8.json, activity8.json and sessions.jsonl. Earlier settings files stay intact. Earlier settings are imported on first launch when available. USB auto-connect is enabled when you opt in to sign-in setup. Launch at sign-in adds a user startup shortcut. Global shortcuts use Ctrl + Alt with Left or Right to switch, A to resume Auto and U to show or hide.
+
+GAMES
+
+In Automation > Game profiles use one rule per line. The third column can be a custom canvas name. A profile also registers the executable for game detection.
+RDR2, 90, Frame lab
+r5apex_dx12, 165, Pace
+bf6, 144, Desk mix
+
+Use Gaming > Edit games for other process names. Full-screen detection can include unlisted apps. Disable it for presentations or videos that trigger gaming. Pace shows current and average FPS, 1% and 0.1% lows and power. Frame lab shows recent frame times, stutters and clocks. Test FPS measures a small Direct3D surface for 15 seconds. The result tests capture, not gaming performance.
+
+Gaming > Install FPS service adds UnderbarFrames6 under Windows Local Service. It starts with Windows and collects presentation events only for the requested game or the 15-second DirectX test. Gaming > Remove FPS service reverses this. The last test result is stored in %LOCALAPPDATA%\Underbar\fps-check.txt. The upgrade leaves L-Connect settings alone.
+
+The FPS service prepares an idle Windows event tracing session before gameplay. It enables graphics events for the selected game PID only during measurement. On disconnect or switching games it disables event collection and discards the old measurements, keeping the session available until the service stops. No trace files are saved. Windows DX listens for presentation events for the selected PID. When DirectX supplies no samples, the service checks Windows graphics presentation events after three seconds and tries PresentMon after eight seconds if enabled. Sources are measured independently. The 15-second test checks DirectX then forces the alternate Windows graphics path. Session history records the last FPS source and capture issue. EA Desktop is excluded from automatic full-screen game matching. The FPS service or temporary approved helper can fall back to NVIDIA FrameView SDK's existing PresentMon_x64.exe when enabled. MSI Afterburner shared sensors are a secondary source. Games can restrict tracking. No game hooks are installed. Frame generation, desktop composition and multiple swap chains can produce different rates from an in-game overlay. The app selects the busiest swap chain. It refreshes FPS from the last two seconds. For Windows DX and PresentMon, lows use the slowest 1% and 0.1% of intervals in the latest 30 seconds after 100 and 1000 samples. The graph samples the latest frame interval each second. Stutters count intervals above both 33.33 ms and 2.5 times the recent mean in the 30-second window. Afterburner reports its own readings.
+
+Activity tracking uses the focused process. Leaving the game for more than the hold interval (at least 8 seconds) ends a session. Sessions lasting at least five seconds are logged locally. Session recap appears for 30 seconds in Auto. History averages one-second FPS samples and records the lowest rolling lows. GPU watt-hours are an estimate integrated from reported GPU power. Whole-PC power, wall energy and missing sensors are not estimated. Use Automation > Session history to export a CSV. Disable Game detection to stop activity logging.
+
+AUDIO & LIGHTING
+
+Use Sound > Output analysis to enable local WASAPI loopback. Select Hi-Fi or Spectrum as the automatic music page. It analyses output samples in memory, without opening the microphone or writing audio files. Protected or exclusive streams and unsupported devices can give silence. Hi-Fi uses stereo peak-style needles. Spectrum uses a 2048-sample transform and waveform. Volume and device name follow the default audio endpoint while analysis runs.
+
+Spotify, Apple Music and web video depend on the Windows media session exposed by the player. Web player detection covers browsers including Zen and Firefox when identified. Keep Spotify only off for other apps. Select a lyrics folder containing legally obtained local files named Artist - Title.lrc with [00:12.34] timestamps. The Music page displays the current line. Lyrics are not downloaded.
+
+Match dashboard, Spectrum, Breathe, Solid, Comet, GPU temperature, Album colours, Audio spectrum, Screen edges, Thermal alert, Timer progress and FPS target drive the 60 LEDs. Lights off sends black. Leave unchanged releases LED control, which may leave the last colour. Album colours require artwork. Screen edges samples thin strips on the primary monitor locally and only while connected. Protected content can give black. Privacy mode blocks screen sampling and hides calendar, market and widget text. It stops phone control. Taskbar pulse reacts to flashing taskbar alerts, breaks and new widget notification IDs, without reading message bodies.
+
+SOURCES
+
+Weather & AQI is optional. It sends the selected coordinates to Open-Meteo, using Hyderabad by default. It requests temperature, weather code and modelled US AQI about every 15 minutes. US AQI is a different scale from India's national AQI. No forecast is bundled. Weather data © Open-Meteo, air quality data CAMS via Open-Meteo. See https://open-meteo.com/en/docs and https://open-meteo.com/en/docs/air-quality-api
+
+Calendar reads a local ICS export periodically. It selects the next explicit DTSTART and SUMMARY. Recurrence rules are not expanded. Use an expanded export with UTC, local or recognised Windows time zones. World clocks accepts up to four Windows time-zone IDs. In Teams the meeting clock estimates the period of Windows-reported Teams camera or microphone use. It cannot infer a Teams mute button or a meeting with both devices inactive. Resolve and Lightroom use foreground app detection.
+
+Markets reads a local updating CSV from your provider, polled about every 15 seconds. No price subscription is included. Use one row per symbol with no embedded commas. The final timestamp column is recommended. Watchlist filters the symbols. The following row is a format example only.
+symbol,price,change,as of
+DEMO,100.20,+0.5%,18:42
+
+Network uses total traffic on active adapters and can count VPN traffic twice. Sustained downlink above the MB/s threshold triggers Transfer. Totals are since app launch. ETA needs a download client feed. Ping requires an explicit host that responds to ICMP. Battery reporting depends on XInput and Bluetooth metadata. SSD temperature is the hottest reading exposed through Windows storage counters, if permitted. Drive space is for the Windows volume. The CPU clock uses the highest available Afterburner core clock. A dash means no valid reading.
+
+WIDGET FEED & RESOLVE
+
+Turn on Sources > Widget feed. External tools can publish a UTF-8 JSON object to %LOCALAPPDATA%\Underbar\widgets.json at least every 45 seconds. The file must be smaller than 64 KB. Values are display strings for Plugin 1 through Plugin 4. The remaining fields are optional. For example, a download manager could write the following data.
+{"values":["Render node","Online","Queue 2","ETA 03m"],"download":"Assets","eta":180,"notification":"job-17"}
+Other supported fields include render (percent), hotspot, memory and ssd (°C), and millivolts. Only send real readings. A changed notification ID can trigger the LED pulse. This interface reads data and does not execute plug-in code.
+
+Optional Resolve integration uses the supplied UnderbarRender.lua. To use with a compatible Resolve scripting runtime, copy it into %APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Scripts\Utility and restart Resolve. Start a render, then run UnderbarRender from Workspace > Scripts. It only reads job status and writes a progress number to %LOCALAPPDATA%\Underbar\resolve.txt. Requires Resolve's Lua scripting API, rendering status and bmd.wait for repeated updates. No scripting permissions are changed. If unavailable, the Studio page still displays CPU, GPU, VRAM and disk activity.
+
+REMOTE
+
+Start the remote explicitly on a private IPv4 interface. Open the displayed HTTP address in your phone browser while connected to the same trusted Wi-Fi and type the temporary code. The connection is unencrypted. Other people on the network who obtain the code could control media, timers and dashboards. Do not expose this port to the internet. Firewall and network isolation settings may block access. The app makes no firewall changes. Stop or exit invalidates the code. The web page receives no telemetry or screen captures.
+
+CREDITS
+
+Independent project, unaffiliated with Lian Li. The LCD and LED WinUSB senders are C# adaptations of immortalbob's protocol references under CC BY 4.0. Changes include bounded transfers, identification checks, independent animation and custom rendering.
+https://github.com/immortalbob/lian-li-universal-screen-protocol
+https://creativecommons.org/licenses/by/4.0/
+MSI sensor definitions follow MAHMSharedMemory.h in the installed Afterburner SDK. No third-party driver or profiling tool is bundled.
+
+

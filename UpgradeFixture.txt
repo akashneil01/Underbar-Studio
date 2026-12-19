@@ -1,0 +1,41 @@
+﻿    class Storage:IDisposable{
+        public object GetValue(string key){return null;}
+        public void SetValue(string key,object value){if(fail&&key=="InstallLocation")throw new IOException("test failure");}
+        public void Dispose(){}
+    }
+    static bool fail;
+    [STAThread] static int Main(string[] args){
+        try{
+            fail=args.Contains("fail");
+            var dest=folder;
+            folder=Path.Combine(Path.GetDirectoryName(dest),"Underbar Studio 7");
+            string prior=folder;
+            Extract();File.Copy(Application.ExecutablePath,Manager);
+            var places=new[]{Environment.SpecialFolder.Programs,Environment.SpecialFolder.DesktopDirectory,Environment.SpecialFolder.Startup};
+            foreach(var parent in places){
+                if(parent==Environment.SpecialFolder.Startup&&args.Contains("off"))continue;
+                Shortcut(Link(parent).Replace("Studio.lnk","Studio 7.lnk"),parent==Environment.SpecialFolder.Startup?"--tray":"");
+            }
+            folder=dest;
+            try{Update(prior);if(fail)return 7;}catch(IOException ex){if(!fail||ex.Message!="test failure")throw;}
+            foreach(var parent in places){
+                string old=Link(parent).Replace("Studio.lnk","Studio 7.lnk");
+                bool expected=parent!=Environment.SpecialFolder.Startup||!args.Contains("off");
+                if(Ours(Link(parent),App)!=(expected&&!fail)||Ours(old,Path.Combine(prior,files[0]))!=(expected&&fail))return 4;
+            }
+            if(!File.Exists(Path.Combine(prior,files[0]))||File.Exists(App)==fail)return 5;
+            if(!fail&&FileVersionInfo.GetVersionInfo(App).FileMajorPart!=8)return 6;
+            if(args.Contains("restore")){
+                string archive=Directory.GetDirectories(Path.Combine(Application.StartupPath,"Underbar","Rollback")).Single();
+                string doc=Path.Combine(folder,files[1]);
+                File.WriteAllText(doc,"changed");
+                System.Threading.Thread.Sleep(1100);
+                restoreFrom=archive;Update(folder);
+                if(File.ReadAllText(doc)!=File.ReadAllText(Path.Combine(prior,files[1]))||!Ours(Link(places[2]),App))return 8;
+                var other=Directory.GetDirectories(Path.GetDirectoryName(archive)).Single(x=>x!=archive);
+                if(File.ReadAllText(Path.Combine(other,files[1]))!="changed")return 9;
+            }
+            return 0;
+        }catch(Exception e){Console.WriteLine(e);return 2;}
+    }
+}
