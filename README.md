@@ -2,7 +2,7 @@
 
 A more personal home for the information that matters at your desk.
 
-Underbar Studio is a Windows 11 x64 companion for the Lian Li 8.8-inch Universal Screen (1920 x 480). It brings dashboards, desk profiles, alerts and ambient visuals together on a secondary display designed to be useful at a glance.
+**Underbar Studio is designed specifically for the Lian Li 8.8-inch Universal Screen (1920 x 480) on Windows 11 x64.** It brings dashboards, desk profiles, alerts and ambient visuals together on a secondary display designed to be useful at a glance.
 
 ## The idea
 
