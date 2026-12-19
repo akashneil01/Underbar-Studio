@@ -6,7 +6,9 @@ Underbar Studio is a Windows 11 x64 companion for the Lian Li 8.8-inch Universal
 
 ## The idea
 
-A workspace should give you the right information without constantly pulling you away from what you are doing. Underbar Studio makes a small screen part of the desk: a place to see your system, session and everyday context, with a look that feels like your own.
+Underbar Studio is a hobby project I've been working on with the help of ChatGPT. I saw a lot of potential in the display, but felt its existing app limited what it could do. I wanted to design different software that could explore more of that potential and bring my vision to the screen. A workspace should give you the right information without constantly pulling you away from what you are doing. Underbar Studio makes a small screen part of the desk: a place to see your system, session and everyday context, with a look that feels like your own.
+
+I imagined a screen beneath my monitor that could be more than a dashboard: a contextual monitor that helps me see information relevant to what I'm doing.
 
 It is for gamers, creators and desk enthusiasts who want a more expressive, practical secondary display for play, work and everything in between.
 
